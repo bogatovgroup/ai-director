@@ -66,9 +66,9 @@ _graph = [
      "author": {"@type": "Person", "name": "Сергей Курьян", "url": "https://sergeykuryan.ru"},
      "offers": [_offer("Онлайн", "150000"), _offer("Комбинированный", "250000"), _offer("Офлайн в Москве", "500000")],
      "hasCourseInstance": [
-        {"@type": "CourseInstance", "courseMode": "Online", "startDate": "2026-12-07", "courseWorkload": "PT141H"},
-        {"@type": "CourseInstance", "courseMode": "Blended", "startDate": "2026-12-07", "location": {"@type": "Place", "name": "Москва", "address": "Москва"}},
-        {"@type": "CourseInstance", "courseMode": "Onsite", "startDate": "2026-12-07", "location": {"@type": "Place", "name": "Москва", "address": "Москва"}}]},
+        {"@type": "CourseInstance", "courseMode": "Online", "startDate": "2026-12-10", "courseWorkload": "PT141H"},
+        {"@type": "CourseInstance", "courseMode": "Blended", "startDate": "2026-12-10", "location": {"@type": "Place", "name": "Москва", "address": "Москва"}},
+        {"@type": "CourseInstance", "courseMode": "Onsite", "startDate": "2026-12-10", "location": {"@type": "Place", "name": "Москва", "address": "Москва"}}]},
     {"@type": "Event", "name": "Онлайн-конференция: запуск курса «ИИ-Директор»", "startDate": "2026-12-10T19:00:00+03:00",
      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
      "location": {"@type": "VirtualLocation", "url": base + "/#conference"}, "organizer": {"@id": base + "/#org"},
